@@ -8,7 +8,7 @@ test('Valid stock calculation', async () => {
         .send({ quantity: 100, sold: 30 });
 
     expect(response.statusCode).toBe(200);
-    expect(response.body.remaining).toBe(80);
+    expect(response.body.remaining).toBe(70);
 });
 
 test('Invalid stock calculation', async () => {
